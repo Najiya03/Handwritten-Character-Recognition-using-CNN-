@@ -1,0 +1,6 @@
+Flask
+numpy
+opencv-python-headless
+Pillow
+tensorflow-cpu==2.15.0
+h5py
